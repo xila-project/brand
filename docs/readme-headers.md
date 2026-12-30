@@ -19,6 +19,9 @@ Each header is a self-contained 1280 × 224 SVG with outlined lettering and a tr
 | `website` | [Light](../assets/headers/xila-website-header-light.svg) | [Dark](../assets/headers/xila-website-header-dark.svg) |
 | `brand` | [Light](../assets/headers/xila-brand-header-light.svg) | [Dark](../assets/headers/xila-brand-header-dark.svg) |
 | `wasm_application_template` | [Light](../assets/headers/xila-wasm_application_template-header-light.svg) | [Dark](../assets/headers/xila-wasm_application_template-header-dark.svg) |
+| `wasm_c_application_template` | [Light](../assets/headers/xila-wasm_c_application_template-header-light.svg) | [Dark](../assets/headers/xila-wasm_c_application_template-header-dark.svg) |
+| `wasm_zig_application_template` | [Light](../assets/headers/xila-wasm_zig_application_template-header-light.svg) | [Dark](../assets/headers/xila-wasm_zig_application_template-header-dark.svg) |
+| `native_zig_application_template` | [Light](../assets/headers/xila-native_zig_application_template-header-light.svg) | [Dark](../assets/headers/xila-native_zig_application_template-header-dark.svg) |
 | `.github` | [Light](../assets/headers/xila-community-header-light.svg) | [Dark](../assets/headers/xila-community-header-dark.svg) |
 
 ## Edit and regenerate

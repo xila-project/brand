@@ -54,6 +54,24 @@
     "description": "A Rust starter for your first Xila application."
   },
   {
+    "repository": "wasm_c_application_template",
+    "slug": "wasm_c_application_template",
+    "title": "WebAssembly C app template",
+    "description": "A C and C++ starter for your first Xila application."
+  },
+  {
+    "repository": "wasm_zig_application_template",
+    "slug": "wasm_zig_application_template",
+    "title": "WebAssembly Zig app template",
+    "description": "A Zig starter for your first Xila application."
+  },
+  {
+    "repository": "native_zig_application_template",
+    "slug": "native_zig_application_template",
+    "title": "Native Zig app template",
+    "description": "A Zig starter for your first native Xila application."
+  },
+  {
     "repository": ".github",
     "slug": "community",
     "title": "Community",
