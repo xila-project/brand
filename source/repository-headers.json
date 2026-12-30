@@ -66,6 +66,18 @@
     "description": "A Zig starter for your first Xila application."
   },
   {
+    "repository": "native_c_application_template",
+    "slug": "native_c_application_template",
+    "title": "Native C app template",
+    "description": "A C starter for your first native Xila application."
+  },
+  {
+    "repository": "native_rust_application_template",
+    "slug": "native_rust_application_template",
+    "title": "Native Rust app template",
+    "description": "A Rust starter for your first native Xila application."
+  },
+  {
     "repository": "native_zig_application_template",
     "slug": "native_zig_application_template",
     "title": "Native Zig app template",
