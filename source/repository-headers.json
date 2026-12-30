@@ -69,7 +69,7 @@
     "repository": "native_c_application_template",
     "slug": "native_c_application_template",
     "title": "Native C app template",
-    "description": "A C starter for your first native Xila application."
+    "description": "A C and C++ starter for your first native Xila application."
   },
   {
     "repository": "native_rust_application_template",

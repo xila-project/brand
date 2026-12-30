@@ -41,6 +41,6 @@ def headers(root, config, symbol, svg):
                 + text(entry["title"], 210, 115, 52, 800, foreground)
                 + text(entry["description"], 213, 158, 24, 400, foreground)
             )
-            title = escape(f"Xila {entry['title']} — {entry['description']}")
+            title = escape(f"Xila {entry['title']} - {entry['description']}")
             yield f"xila-{entry['slug']}-header-{theme}.svg", svg(1280, 224, body, title)
     font.close()
